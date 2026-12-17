@@ -1,0 +1,15 @@
+Options -Indexes
+DirectoryIndex index.php
+RewriteEngine On
+
+# Eski manzillar saqlanadi. Faqat ro‘yxatdagi sahifalar ochiladi.
+RewriteRule ^kirish\.php$ client/auth/login.php [END]
+RewriteRule ^royxat\.php$ client/auth/register.php [END]
+RewriteRule ^(dashboard|kurslar|kurs|dars|profil|sozlamalar|kod-yozish|kod-manbasi)\.php$ client/pages/$1.php [END]
+RewriteRule ^assets/(.+)$ client/assets/$1 [END]
+RewriteRule ^admin$ /admin/ [R=302,L]
+RewriteRule ^admin/(?:index\.php)?$ client/admin/index.php [END]
+RewriteRule ^admin/(assets/.+|actions\.js|admin\.css)$ client/admin/$1 [END]
+RewriteRule ^logout\.php$ server/api/logout.php [END]
+RewriteRule ^api\.php$ server/api/index.php [END]
+RewriteRule ^api/(auth|courses|lessons|projects|users)\.php$ server/api/$1.php [END]

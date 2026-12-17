@@ -1,0 +1,8 @@
+.admin-row-actions, .admin-detail-actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.admin-row-actions .btn { white-space: nowrap; }
+.admin-row-actions svg, .admin-detail-actions svg, .admin-confirm svg { width: 14px; height: 14px; vertical-align: -2px; }
+.admin-record-fields { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: 14px; }
+.admin-record-fields > div { padding: 14px; border: 1px solid #e9ecef; border-radius: 6px; }
+.admin-record-fields dd { margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.admin-confirm { width: min(500px, calc(100% - 32px)); max-height: calc(100% - 32px); padding: 0; border: 0; border-radius: 6px; }
+.admin-confirm::backdrop { background: rgba(0,0,0,.5); }
